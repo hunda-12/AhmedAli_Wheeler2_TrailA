@@ -1,0 +1,135 @@
+﻿<Page x:Class="AhmedAli_Wheeler2_TrailA.viewDatails"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:AhmedAli_Wheeler2_TrailA"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="viewDatails" Background="Black">
+
+
+    <Border CornerRadius="30" Background="#FF060636" Margin="57,32,53,37">
+        <Grid Background="#060636" HorizontalAlignment="Center"
+    VerticalAlignment="Center" Width="536" Height="296" >
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="20"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="300"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Text="View Page"
+             Foreground="White"
+             FontSize="24"
+             Grid.Row="0"
+             HorizontalAlignment="Left" Grid.Column="1" Margin="20,0,0,20" Grid.RowSpan="2"/>
+
+            <Label Content="product Name"
+         Foreground="White"
+         Grid.Row="2"
+         Grid.Column="0"/>
+            <TextBox x:Name="PN"
+           Grid.Row="2"
+           Grid.Column="1"
+           Margin="0,5"/>
+
+            <Label Content="Price"
+         Foreground="White"
+         Grid.Row="3"
+         Grid.Column="0"/>
+            <TextBox x:Name="P"
+           Grid.Row="3"
+           Grid.Column="1"
+           Margin="0,5"/>
+
+            <Label Content="Descreption"
+         Foreground="White"
+         Grid.Row="4"
+         Grid.Column="0"/>
+            <TextBox x:Name="DS"
+               Grid.Row="4"
+               Grid.Column="1"
+               Margin="0,5"/>
+
+            <Label Content="Prodect id"
+         Foreground="White"
+         Grid.Row="5"
+         Grid.Column="0"/>
+            <TextBox x:Name="PID"
+               Grid.Row="5"
+               Grid.Column="1"
+               Margin="0,5"/>
+
+
+            <Label Content="qintity"
+         Foreground="White"
+         Grid.Row="6"
+         Grid.Column="0"/>
+            <TextBox x:Name="Qun"
+               Grid.Row="6"
+               Grid.Column="1"
+               Margin="0,5"/>
+
+
+            <Label Content="category"
+         Foreground="White"
+         Grid.Row="7"
+         Grid.Column="0"/>
+            <TextBox x:Name="catg"
+               Grid.Row="7"
+               Grid.Column="1"
+               Margin="0,5"/>
+
+
+
+
+            <WrapPanel Grid.Row="10" HorizontalAlignment="Left" VerticalAlignment="Top" Height="40" Width="405" Margin="79,4,0,0" Grid.ColumnSpan="2" >
+
+
+
+                <Border  Margin="20 , 0 ,30 , 0" CornerRadius="20" Width="156" Grid.RowSpan="2" Height="39">
+                    <Border.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="#FF17BEA0" Offset="0.934"/>
+                            <GradientStop Color="#FF5B5BFF" Offset="0"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Button Foreground="White" FontWeight="Bold" FontSize="18" Margin="20,5,20,5" Background="{x:Null}" Click="Button_Click_1">Update</Button>
+                </Border>
+                <Border CornerRadius="20" Width="156" Height="39">
+                    <Border.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="#FF17BEA0" Offset="0.934"/>
+                            <GradientStop Color="#FF5B5BFF" Offset="0"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Button Foreground="White" FontWeight="Bold" FontSize="18" Margin="20,5,20,5" Background="{x:Null}" Click="Button_Click_2" Content="reload"/>
+                </Border>
+
+
+            </WrapPanel>
+
+
+            <TextBlock Grid.Row="10"
+             Foreground="Wheat"
+             HorizontalAlignment="Left"
+             Margin="0,91,0,-107" 
+             Cursor="Hand" Text="proudect list page" Grid.Column="1"/>
+
+        </Grid>
+    </Border>
+</Page>

@@ -1,0 +1,118 @@
+﻿<Page x:Class="AhmedAli_Wheeler2_TrailA.productList"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:AhmedAli_Wheeler2_TrailA"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="productList" Background="Black">
+
+    <Border CornerRadius="30" Background="#FF060636" Margin="13,28,16,21">
+        <Grid Margin="20" >
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto" ></RowDefinition>
+                <RowDefinition Height="*" ></RowDefinition>
+                <RowDefinition Height="auto" ></RowDefinition>
+
+            </Grid.RowDefinitions>
+            <Label 
+     Foreground="White"
+     Grid.Row="0"
+     Content="Product List Page"
+     FontFamily="Bodoni MT Black"
+     FontSize="30"
+     HorizontalAlignment="Center"
+     VerticalAlignment="Top" Margin="0,10,0,0"></Label>
+
+            <Border CornerRadius="20" Width="109" Margin="38,10,584,295" Grid.RowSpan="2">
+                <Border.Background>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FF5F62C2" Offset="0.934"/>
+                        <GradientStop Color="#FF7B7B8A" Offset="0"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <Button FontSize="20" Margin="20,10,20,10" Background="{x:Null}">Reload</Button>
+            </Border>
+
+
+            <Label
+    FontSize="50"
+    HorizontalAlignment="Left"
+VerticalAlignment="Top" Margin="6,17,0,0" Foreground="White" Grid.Row="0" Width="933" Grid.RowSpan="2"
+    >ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ</Label>
+
+
+            <Border  Margin="20 , 0 ,0 , 0" CornerRadius="20" Width="156" Grid.RowSpan="2" Height="39">
+                <Border.Background>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FF17BEA0" Offset="0.934"/>
+                        <GradientStop Color="#FF5B5BFF" Offset="0"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+                <Button Foreground="White" FontWeight="Bold" FontSize="18" Margin="-255,-61,295,71" Background="{x:Null}" Click="Button_Click_1">reload</Button>
+            </Border>
+
+
+
+            <DataGrid Grid.Row="1" AutoGenerateColumns="True" Name="DGP" Margin="0,43,0,79" Grid.RowSpan="2" >
+
+            </DataGrid>
+
+
+            <WrapPanel Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Top" Height="40" Width="692" Margin="0,118,0,0" >
+
+
+                <TextBox Name="SearchBox" RenderTransformOrigin="0.5,0.5" Width="205">
+                    <TextBox.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform ScaleX="-1"/>
+                            <SkewTransform/>
+                            <RotateTransform/>
+                            <TranslateTransform/>
+                        </TransformGroup>
+                    </TextBox.RenderTransform>
+                </TextBox>
+
+                <Border Margin="15 ,0 ,0 ,0" CornerRadius="20" Width="118" Grid.RowSpan="2" Height="39">
+                    <Border.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="#FF17BEA0" Offset="0.934"/>
+                            <GradientStop Color="#FF5B5BFF" Offset="0"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Button Foreground="White" FontWeight="Bold" FontSize="18" Margin="20,5,20,5" Background="{x:Null}" Click="Button_Click">search</Button>
+                </Border>
+
+                <Border  Margin="20 , 0 ,0 , 0" CornerRadius="20" Width="156" Grid.RowSpan="2" Height="39">
+                    <Border.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="#FF17BEA0" Offset="0.934"/>
+                            <GradientStop Color="#FF5B5BFF" Offset="0"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Button Foreground="White" FontWeight="Bold" FontSize="18" Margin="20,5,20,5" Background="{x:Null}" Click="Button_Click_1">view datails</Button>
+                </Border>
+
+
+                <Border  Margin="20 , 0 ,0 , 0" CornerRadius="20" Width="156" Grid.RowSpan="2" Height="39">
+                    <Border.Background>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="#FF17BEA0" Offset="0.934"/>
+                            <GradientStop Color="#FF5B5BFF" Offset="0"/>
+                        </LinearGradientBrush>
+                    </Border.Background>
+                    <Button Foreground="White" FontWeight="Bold" FontSize="18" Margin="20,5,20,5" Background="{x:Null}" Click="Button_Click_2">remove</Button>
+                </Border>
+
+                
+            </WrapPanel>
+
+
+
+
+        </Grid>
+    </Border>
+
+</Page>
