@@ -125,7 +125,7 @@
 
 
             <TextBlock Grid.Row="10"
-             Foreground="Wheat"
+             Foreground="White"
              HorizontalAlignment="Left"
              Margin="0,91,0,-107" 
              Cursor="Hand" Text="proudect list page" Grid.Column="1"/>
